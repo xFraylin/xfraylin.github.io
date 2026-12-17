@@ -2,7 +2,7 @@
 title: IP-Geolocation
 description: This is a sample script That you can get the geolocation with the ip address.
 author: xFraylin
-date: 2024-11-28 3:37:00 0800+
+date: 2024-11-28 03:37:00 +0800
 categories: [Bash]
 tags: [script]
 image:
@@ -18,7 +18,7 @@ read  ip
 if [ -z "$ip" ]; then
     exit 1
 fi
-curl ipinfo.io/$ip?token=17ee73b03b28ca 
+curl ipinfo.io/$ip?token=TU_TOKEN 
 ```
 
 ### Explanation
