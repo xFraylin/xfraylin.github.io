@@ -24,7 +24,7 @@ nmap -sCV serve.prod.local
 We perform a basic nmap script,version. As you can see have smb available
 {: .prompt-info }
 
-#Well once we know that there is an smb service running let's try to check if have public files, in my case when I tried with ```smbmap it doesn't work, then i did with smbclient```
+Well once we know that there is an smb service running let's try to check if have public files, in my case when I tried with ```smbmap it doesn't work, then i did with smbclient```
 ![Desktop View](https://github.com/xFraylin/xfraylin.github.io/blob/main/assets/Powershell/2smbcl.png?raw=true)
 
 >
